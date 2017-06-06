@@ -28,8 +28,8 @@ Currently only Windows was tested extensively and has support for a native insta
 ## Actions (Apps)
 AsTeRICS Ergo can be extended by Apps, as for example:
 * Environmental Control
-  * Control infrared devices e.g. TV, HiFi: **implemented **using IrTrans HW
-  * Control lights and electrical appliances: **implemented **using FS20 HW
+  * Control infrared devices e.g. TV, HiFi: **implemented** using IrTrans HW
+  * Control lights and electrical appliances: **implemented** using FS20 HW
 * Augmentative and Alternative Communication (AAC): not implemented
   * Provide support to create grids with symbols and text and certain actions.
   * Provide speech synthesis for cells
