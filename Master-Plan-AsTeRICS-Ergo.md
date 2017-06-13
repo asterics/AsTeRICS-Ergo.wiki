@@ -33,13 +33,13 @@ Currently only Windows was tested extensively and has support for a native insta
 
 ## Actions (Apps)
 AsTeRICS Ergo can be extended by Apps, as for example:
-### Augmentative and Alternative Communication (AAC) (not implemented)
+### Augmentative and Alternative Communication (AAC)
 The [Open Voice Factory project](http://www.theopenvoicefactory.org/) allows creating communication grids. In AsTeRICS Ergo similar functionality should be integrated reusing the grid-technology in the UI.
   * Provide support to create grids with symbols and text and certain actions.
   * Provide speech synthesis for cells
   * Provide adding/changing of symbols
   * Support importing existent grids from library??
-### Environmental Control (implemented)
+### Environmental Control
   * Control infrared devices e.g. TV, HiFi: **implemented** using IrTrans HW
   * Control lights and electrical appliances: **implemented** using FS20 HW
 ### Other Apps e.g. Gaming Control
