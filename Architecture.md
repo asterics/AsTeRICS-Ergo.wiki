@@ -31,15 +31,15 @@ allows to install new apps or delete existing ones. In the first version install
 ## Functional Apps
 Functional apps can implement any useful functionality like environmental control or AAC. Characteristics of a functional app:
 * has an own **AsTeRICS model** in the background (if needed). E.g. the current environmental control has the model `envControl.acs` which contains instances for IrTrans/FS20. The own model/models are included in the *.zip package.
-* communication with ARE REST-interface to start/stop models and send/receive data to/from model components
-* saves own configuration data (e.g. learned commands in envControl)
-* there is one ARE instance in the background, where one model of a functional app runs at a time
+* **communication with ARE REST-interface** to start/stop models and send/receive data to/from model components
+* saves **own configuration data** (e.g. learned commands in envControl)
+* there is **one ARE instance** in the background, where one model of a functional app runs at a time
 
 ## Input Apps
 Input Apps are used to configure an alternative input modality and/or run software that is needed for it. Characteristics:
 * has an own **AsTeRICS model** in the background (if needed). this model can convert actions of the input device to e.g. to keyboard-actions or configure hardware (e.g. flipMouse).
-* also communication with ARE REST-interface and own configuration data
-* have an own ARE instance in the background where one input-app runs at a time. So there can be maximum two ARE instances running, one for an functional app and one for an input app.
+* also **communication with ARE REST-interface** and **own configuration data**
+* have an **own ARE instance** in the background where one input-app runs at a time. So there can be maximum two ARE instances running, one for an functional app and one for an input app.
 * data/content of input apps is stored in the same ARE-folder like functional apps. So the only difference is that models of input apps run on a second ARE runtime.
 
 # Open Questions
