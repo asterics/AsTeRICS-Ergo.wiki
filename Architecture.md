@@ -24,4 +24,4 @@ Every app will have a own folder in "webapps", have a own "index.html" and will 
 ## Management Apps
 An management apps will have the prefix "AsTeRICS" in the name in order to differenciate them from other apps. In the first version there will be two basic management Apps:
 * *AsTeRICS Start*  
-lists all currently installed apps and provides a possibility to start them. May looks similar to the current start-page of AsTeRICS-Ergo (see: (https://asterics.github.io/AsTeRICS-Ergo/mock.html#!/home) )
+lists all currently installed apps and provides a possibility to start them. May looks similar to the current start-page of AsTeRICS-Ergo (see: https://asterics.github.io/AsTeRICS-Ergo/mock.html#!/home )
