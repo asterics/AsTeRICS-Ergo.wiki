@@ -47,6 +47,8 @@ In the future AsTeRICS-Ergo become the "Web-Version" of AsTeRICS. So there will 
 * will be distributed with an own installer, like now.
 * will contain pre-installed apps that are suitable for most users (e.g. environmental control, AAC). Additional apps like WebACS can be installed manually. Alternatively on the first run the user will be asked which apps to activate (to show in "AsTeRICS Start" - the list of available apps)
 
+**Each app will be developed as own git-project** containing the webapp-files and some build-tool (e.g. ant) that generates a package-file that can be installed in AsTeRICS-Ergo.
+
 # Open Questions
 * Show "AsTeRICS AppStore" app in normal app-list or is it a special button/link on a special place in the UI?
 * format and content of an app-package (e.g. *.zip)? Digital Signature? metadata format?
