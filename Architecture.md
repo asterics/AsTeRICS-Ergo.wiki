@@ -23,5 +23,11 @@ Every app will have a own folder in "webapps", have a own "index.html" and will 
 
 ## Management Apps
 An management apps will have the prefix "AsTeRICS" in the name in order to differenciate them from other apps. In the first version there will be two basic management Apps:
-* *AsTeRICS Start*  
+* **AsTeRICS Start**  
 lists all currently installed apps and provides a possibility to start them. May looks similar to the current start-page of AsTeRICS-Ergo (see: https://asterics.github.io/AsTeRICS-Ergo/mock.html#!/home )
+* **AsTeRICS Appstore**  
+allows to install new apps or delete existing ones. In the first version installing a new app will be possible by providing and locating a .zip archive containing the needed files, in later version these package could come from a webserver on the internet.
+
+# Open Questions
+* Show "AppStore" app in normal app-list or is it a special button/link on a special place in the UI
+* format and content of an app-package (e.g. *.zip)? Digital Signature?
