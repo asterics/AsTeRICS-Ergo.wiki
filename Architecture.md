@@ -54,4 +54,4 @@ In the future AsTeRICS-Ergo become the "Web-Version" of AsTeRICS. So there will 
 * format and content of an app-package (e.g. *.zip)? Digital Signature? metadata format?
 * Where to save configuration data of webapps?
 * "Standard" for actions/keycodes for all Apps in order to control them? E.g. standard actions for "next item", "prev item", "select", "back" ... is neccessary in order to configure one alternative input device and control everything with it.
-* How to start a second ARE instance via
+* How to start a second ARE instance via ARE-REST-interface?! What about installation Scenario 2 in [[Master Plan AsTeRICS Ergo]] - here it is maybe neccessary to run the first ARE instance remote (e.g. on a raspberryPi) and the second ARE instance on the host (e.g. PC). It is not clear how to achieve this or if this is really neccesary.
