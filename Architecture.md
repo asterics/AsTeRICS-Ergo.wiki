@@ -18,3 +18,10 @@ help to manage, list, open, install or remove other apps
 will realize a specific functionality like environmental control or AAC
 * **Input Apps**  
 can be used to configure special input modalities like camera mouse or FABI buttons
+
+Every app will have a own folder in "webapps", have a own "index.html" and will be independent from the other apps.
+
+## Management Apps
+An management apps will have the prefix "AsTeRICS" in the name in order to differenciate them from other apps. In the first version there will be two basic management Apps:
+* *AsTeRICS Start*  
+lists all currently installed apps and provides a possibility to start them. May looks similar to the current start-page of AsTeRICS-Ergo (see: (https://asterics.github.io/AsTeRICS-Ergo/mock.html#!/home) )
