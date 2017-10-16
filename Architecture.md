@@ -19,7 +19,7 @@ will realize a specific functionality like environmental control or AAC
 * **Input Apps**  
 can be used to configure special input modalities like camera mouse or FABI buttons
 
-Every app will have a own folder in "webapps", have a own "index.html" and will be independent from the other apps.
+Every app will have an own folder in "webapps", have an own "index.html" and will be independent from the other apps. So it will be possible that different apps are written in different web-technologies (Angular, React, pure JS+HTML, ...)
 
 ## Management Apps
 An management apps will have the prefix "AsTeRICS" in the name in order to differenciate them from other apps. In the first version there will be two basic management Apps:
