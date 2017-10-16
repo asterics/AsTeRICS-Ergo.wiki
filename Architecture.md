@@ -12,9 +12,9 @@ With issue https://github.com/asterics/AsTeRICS/issues/163 of the AsTeRICS-Repo 
 * WebACS -> Web version of the AsTeRICS configuration suite
 
 Apps will be divided in three categories:
-* **Management Apps** 
+* **Management Apps**  
 help to manage, list, open, install or remove other apps
-* **Functional Apps**
+* **Functional Apps**  
 will realize a specific functionality like environmental control or AAC
-* **Input Apps**
+* **Input Apps**  
 can be used to configure special input modalities like camera mouse or FABI buttons
