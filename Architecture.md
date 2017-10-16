@@ -33,8 +33,15 @@ Functional apps can implement any useful functionality like environmental contro
 * has an own **AsTeRICS model** in the background (if needed). E.g. the current environmental control has the model `envControl.acs` which contains instances for IrTrans/FS20. The own model/models are included in the *.zip package.
 * communication with ARE REST-interface to start/stop models and send/receive data to/from model components
 * saves own configuration data (e.g. learned commands in envControl)
+* there is one ARE instance in the background, where one model of a functional app runs at a time
+
+## Input Apps
+Input Apps are used to configure an alternative input modality and/or run software that is needed for it. Characteristics:
+* has an own **AsTeRICS model** in the background (if needed). this model can convert actions of the input device to e.g. to keyboard-actions or configure hardware (e.g. flipMouse).
+
 
 # Open Questions
 * Show "AsTeRICS AppStore" app in normal app-list or is it a special button/link on a special place in the UI?
 * format and content of an app-package (e.g. *.zip)? Digital Signature? metadata format?
 * Where to save configuration data of webapps?
+* "Standard" for actions/keycodes for all Apps in order to control them? E.g. standard actions for "next item", "prev item", "select", "back" ... is neccessary in order to configure one alternative input device and control everything with it.
