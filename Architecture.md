@@ -28,6 +28,10 @@ lists all currently installed apps and provides a possibility to start them. May
 * **AsTeRICS Appstore**  
 allows to install new apps or delete existing ones. In the first version installing a new app will be possible by providing and locating a .zip archive containing the needed files, in later version these package could come from a webserver on the internet.
 
+## Functional Apps
+Functional apps can implement any useful functionality like environmental control or AAC. Characteristics of a functional app:
+* has an own **AsTeRICS model** in the background (if needed). E.g. the current environmental control has the model `envControl.acs` which contains instances for IrTrans/FS20
+
 # Open Questions
-* Show "AppStore" app in normal app-list or is it a special button/link on a special place in the UI
-* format and content of an app-package (e.g. *.zip)? Digital Signature?
+* Show "AsTeRICS AppStore" app in normal app-list or is it a special button/link on a special place in the UI?
+* format and content of an app-package (e.g. *.zip)? Digital Signature? metadata format?
