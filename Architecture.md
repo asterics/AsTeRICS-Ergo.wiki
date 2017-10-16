@@ -10,3 +10,11 @@ This page describes the idea for a technical architecture to achieve this.
 With issue https://github.com/asterics/AsTeRICS/issues/163 of the AsTeRICS-Repo there will be a new path/folder "webapps" for the AsTeRICS webserver. It will contain all "Apps" where each app has one specific functionality. Already existing Apps are:
 * Current "AsTeRICS-Ergo" (Environmental Control)
 * WebACS -> Web version of the AsTeRICS configuration suite
+
+Apps will be divided in three categories:
+* **Management Apps ** 
+help to manage, list, open, install or remove other apps
+* **Functional Apps**
+will realize a specific functionality like environmental control or AAC
+* **Input Apps**
+can be used to configure special input modalities like camera mouse or FABI buttons
