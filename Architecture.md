@@ -40,9 +40,11 @@ Input Apps are used to configure an alternative input modality and/or run softwa
 * has an own **AsTeRICS model** in the background (if needed). this model can convert actions of the input device to e.g. to keyboard-actions or configure hardware (e.g. flipMouse).
 * also communication with ARE REST-interface and own configuration data
 * have an own ARE instance in the background where one input-app runs at a time. So there can be maximum two ARE instances running, one for an functional app and one for an input app.
+* data/content of input apps is stored in the same ARE-folder like functional apps. So the only difference is that models of input apps run on a second ARE runtime.
 
 # Open Questions
 * Show "AsTeRICS AppStore" app in normal app-list or is it a special button/link on a special place in the UI?
 * format and content of an app-package (e.g. *.zip)? Digital Signature? metadata format?
 * Where to save configuration data of webapps?
 * "Standard" for actions/keycodes for all Apps in order to control them? E.g. standard actions for "next item", "prev item", "select", "back" ... is neccessary in order to configure one alternative input device and control everything with it.
+* How to start a second ARE instance via
