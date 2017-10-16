@@ -38,7 +38,8 @@ Functional apps can implement any useful functionality like environmental contro
 ## Input Apps
 Input Apps are used to configure an alternative input modality and/or run software that is needed for it. Characteristics:
 * has an own **AsTeRICS model** in the background (if needed). this model can convert actions of the input device to e.g. to keyboard-actions or configure hardware (e.g. flipMouse).
-
+* also communication with ARE REST-interface and own configuration data
+* have an own ARE instance in the background where one input-app runs at a time. So there can be maximum two ARE instances running, one for an functional app and one for an input app.
 
 # Open Questions
 * Show "AsTeRICS AppStore" app in normal app-list or is it a special button/link on a special place in the UI?
