@@ -43,7 +43,7 @@ Input Apps are used to configure an alternative input modality and/or run softwa
 * data/content of input apps is stored in the same ARE-folder like functional apps. So the only difference is that models of input apps run on a second ARE runtime.
 
 # App development and distribution
-In the future AsTeRICS-Ergo become the "Web-Version" of AsTeRICS. So there will be the existing AsTeRICS release containing ARE and ACS and the AsTeRICS-Ergo release, which contains ARE and webapps. So AsTeRICS-Ergo in the future:
+In the future AsTeRICS-Ergo becomes the "Web-Version" of AsTeRICS. So there will be the existing AsTeRICS release containing ARE and ACS and the AsTeRICS-Ergo release, which contains ARE and webapps. So AsTeRICS-Ergo in the future:
 * will be distributed with an own installer, like now.
 * will contain pre-installed apps that are suitable for most users (e.g. environmental control, AAC). Additional apps like WebACS can be installed manually. Alternatively on the first run the user will be asked which apps to activate (to show in "AsTeRICS Start" - the list of available apps)
 
