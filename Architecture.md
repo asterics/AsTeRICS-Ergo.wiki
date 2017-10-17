@@ -55,3 +55,5 @@ In the future AsTeRICS-Ergo becomes the "Web-Version" of AsTeRICS. So there will
 * Where to save configuration data of webapps?
 * "Standard" for actions/keycodes for all Apps in order to control them? E.g. standard actions for "next item", "prev item", "select", "back" ... is neccessary in order to configure one alternative input device and control everything with it.
 * How to start a second ARE instance via ARE-REST-interface?! What about installation Scenario 2 in [[Master Plan AsTeRICS Ergo]] - here it is maybe neccessary to run the first ARE instance remote (e.g. on a raspberryPi) and the second ARE instance on the host (e.g. PC). It is not clear how to achieve this or if this is really neccesary.
+* How to share common used javascript-functions/libraries across all apps (e.g. communication with ARE REST-interface)?
+* Should it be possible that more than one webapp is running at the same time? E.g. split-screen with camera mouse on one part of the screen, environmental control on the other part?!
