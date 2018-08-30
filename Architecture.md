@@ -57,3 +57,7 @@ In the future AsTeRICS-Ergo becomes the "Web-Version" of AsTeRICS. So there will
 * How to start a second ARE instance via ARE-REST-interface?! What about installation Scenario 2 in [[Master Plan AsTeRICS Ergo]] - here it is maybe neccessary to run the first ARE instance remote (e.g. on a raspberryPi) and the second ARE instance on the host (e.g. PC). It is not clear how to achieve this or if this is really neccesary.
 * How to share common used javascript-functions/libraries across all apps (e.g. communication with ARE REST-interface)?
 * Should it be possible that more than one webapp is running at the same time? E.g. split-screen with camera mouse on one part of the screen, environmental control on the other part?!
+
+# Current status
+* This repository (AsTeRICS Ergo) is in reality just an "Functional App" of AsTeRICS Ergo. So this repository at some point maybe should be renamed to "AsTeRICS Ergo Environmental Control"
+* Another "Functional App" is currently in development: the [AsTeRICS Ergo Grid](https://github.com/asterics/AsTeRICS-Ergo-Grid). However the Grid is not a pure "Functional App" because it will also be usable completely standalone, without any AsTeRICS/AsTeRICS Ergo backend. However it will also be possible to control AsTeRICS models with the grid, so it is also in the category of "Functional Apps".
