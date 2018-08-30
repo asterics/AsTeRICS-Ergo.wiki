@@ -1,6 +1,8 @@
 # Master Plan
 In this page the big picture of AsTeRICS Ergo is described in the master plan (see [fig. 1](https://github.com/asterics/AsTeRICS-Ergo/raw/master/documentation/AsTeRICS%20Ergo%20Master%20Plan.png?raw=true)) 
 
+Also see [[Architecture]] for a more technical description of the general AsTeRICS Ergo concept.
+
 ![Master plan of the AsTeRICS Ergo program, describing current and future functionalities](https://github.com/asterics/AsTeRICS-Ergo/blob/master/documentation/AsTeRICS%20Ergo%20Master%20Plan.png?raw=true)
 Fig. 1: Master Plan of AsTeRICS Ergo
 
